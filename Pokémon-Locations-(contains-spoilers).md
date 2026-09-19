@@ -1,4 +1,4 @@
-### They are a mostly a mix of RBY (Red, Blue, Yellow)
+##### They are a mostly a mix of RBY (Red, Blue, Yellow)
 
 |   # | Image | Name | Locations |
 | --: | :---: | ---- | --------- |
